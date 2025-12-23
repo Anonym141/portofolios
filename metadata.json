@@ -1,0 +1,8 @@
+
+{
+  "name": "Lutfi Gilang Portfolio",
+  "description": "High-end minimalist portfolio of Lutfi Gilang Febriansyah, showcasing coding and design expertise.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
